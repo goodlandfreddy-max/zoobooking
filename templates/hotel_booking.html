@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/airbnb.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="hotel-page">
+
+    <h1 class="hotel-title">Hotel Booking</h1>
+
+    <form method="POST">
+        <div class="hotel-booking-container">
+
+            <!-- LEFT COLUMN -->
+            <div class="hotel-left-column">
+                <h2>Select Stay Dates</h2>
+
+                <label>Check-in</label>
+                <input type="text" id="checkin" name="checkin" required style="display:none;">
+                <div id="checkin-calendar"></div>
+
+                <label>Check-out</label>
+                <input type="text" id="checkout" name="checkout" required style="display:none;">
+                <div id="checkout-calendar"></div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="hotel-right-column">
+                <h2>Guest Details</h2>
+
+                <label>Rooms</label>
+                <input type="number" name="rooms" min="1" max="20" value="1">
+
+                <button class="purchase-btn hotel-btn">Book Hotel</button>
+            </div>
+
+        </div>
+    </form>
+</div>
+
+<script>
+    flatpickr("#checkin-calendar", {
+        inline: true,
+        minDate: "today",
+        dateFormat: "Y-m-d",
+        onChange: function(_, dateStr) {
+            document.getElementById("checkin").value = dateStr;
+        }
+    });
+
+    flatpickr("#checkout-calendar", {
+        inline: true,
+        minDate: "today",
+        dateFormat: "Y-m-d",
+        onChange: function(_, dateStr) {
+            document.getElementById("checkout").value = dateStr;
+        }
+    });
+</script>
+
+</body>
+</html>

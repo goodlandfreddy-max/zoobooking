@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 style="text-align:center; margin-bottom: 40px;">
+    Welcome, {{ username }}!
+</h1>
+
+<div class="dashboard-center">
+    <div class="dashboard-grid">
+
+        <a href="/booking" class="dash-card">
+            <h2>🎟 Ticket Booking</h2>
+            <p>Book attractions, events & activities.</p>
+        </a>
+
+        <a href="/hotel-booking" class="dash-card">
+            <h2>🏨 Hotel Booking</h2>
+            <p>Reserve rooms for your stay.</p>
+        </a>
+
+        <a href="/education" class="dash-card">
+            <h2>📘 Educational Visits</h2>
+            <p>View educational articles.</p>
+        </a>
+
+        <a href="/my-bookings" class="dash-card">
+            <h2>📄 My Bookings</h2>
+            <p>View and manage your reservations.</p>
+        </a>
+
+    </div>
+</div>
+
+{% endblock %}

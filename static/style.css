@@ -1,0 +1,455 @@
+/* ------------------------------
+   Global Styles
+------------------------------ */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6ef; /* soft nature green */
+    margin: 0;
+    padding: 0;
+    
+    background: url("/static/images/footprints.png") repeat;
+    background-size: 200px;
+    opacity: 0.95;
+    
+    
+}
+
+.page-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* ------------------------------
+   Navbar (Zoo Theme)
+------------------------------ */
+.navbar {
+    background: #285430; /* deep jungle green */
+    padding: 15px 30px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* "Rigit Zoo" Logo */
+.nav-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffeb99; /* warm safari yellow */
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffeb99; /* safari highlight */
+}
+
+/* ------------------------------
+   Banner (Zoo Theme)
+------------------------------ */
+.banner {
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(135deg, #5f8d4e, #a4be7b); /* jungle fade */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.banner h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ------------------------------
+   Dashboard Cards
+------------------------------ */
+.dashboard-center {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 300px);
+    gap: 90px;
+    justify-items: center;
+}
+
+/* Card appearance (Zoo theme) */
+.dash-card {
+    width: 300px;
+    height: 180px;
+    background: #fff;
+    padding: 25px;
+    text-decoration: none;
+    color: #2b3a26; /* earthy dark green/brown */
+    border-radius: 8px;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.15);
+    border: 2px solid #a3c59a; /* soft leaf border */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dash-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 16px rgba(0,0,0,0.25);
+    border-color: #5f8d4e; /* darker jungle leaf */
+}
+
+.dash-card h2 {
+    margin: 0;
+    font-size: 20px;
+    text-align: center;
+}
+
+.dash-card p {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+    color: #555;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dash-card {
+        width: 90%;
+    }
+}
+
+/* ------------------------------
+   Forms
+------------------------------ */
+.form-box {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Input styles */
+.form-box label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 14px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+.submit-btn,
+.purchase-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    background: #5f8d4e; /* green button */
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover,
+.purchase-btn:hover {
+    background: #40623a;
+}
+
+/* ------------------------------
+   Booking Layout (Grid)
+------------------------------ */
+.booking-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+
+.right-column label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.right-column input[type="number"] {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ------------------------------
+   Calendar Box
+------------------------------ */
+.calendar-box,
+#calendar,
+#calendar1,
+#calendar2 {
+    margin-top: 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    padding: 10px;
+}
+
+/* ------------------------------
+   Table Styling
+------------------------------ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th {
+    background: #285430; /* jungle green */
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #eef5e5;
+}
+
+/* ------------------------------
+   Button Links
+------------------------------ */
+a.button-link {
+    display: inline-block;
+    background: #5f8d4e;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+a.button-link:hover {
+    background: #40623a;
+}
+.banner {
+    width: 100%;
+    height: 300px;
+    background: url("/static/img/animals.png") center/cover no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+
+    /* Optional color overlay so text stays readable */
+    position: relative;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35); /* Slight dark overlay */
+}
+
+.banner h1 {
+    position: relative;
+    z-index: 2;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* -----------------------------------
+   Education Article Cards
+----------------------------------- */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.edu-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.edu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 14px rgba(0,0,0,0.25);
+}
+
+.edu-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.edu-content {
+    padding: 15px 20px;
+}
+
+.edu-content h2 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.edu-content p {
+    font-size: 14px;
+    color: #555;
+}
+.page-container::before,
+.page-container::after {
+    content: "";
+    position: absolute;
+    top: 100px;
+    width: 150px;
+    height: 300px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.35;
+}
+
+.page-container::before {
+    left: 0;
+    background-image: url("/static/images/leafs.png");
+}
+
+.page-container::after {
+    right: 0;
+    background-image: url("/static/images/leafs.png");
+}
+.dashboard-center {
+    padding: 20px;
+    background: linear-gradient(180deg, #ffffff00, #e8f5e9);
+    border-radius: 10px;
+}
+/* ----------------------------
+   HOTEL BOOKING PAGE
+----------------------------- */
+
+.hotel-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffffaa;
+    border-radius: 10px;
+}
+
+.hotel-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #2b3a26;
+}
+
+.hotel-booking-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 30px;
+}
+
+.hotel-left-column,
+.hotel-right-column {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.15);
+}
+
+/* Fields spacing */
+.hotel-left-column label,
+.hotel-right-column label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.hotel-right-column input {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 2px solid #ccc;
+}
+
+#checkin-calendar,
+#checkout-calendar {
+    margin-top: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Button */
+.hotel-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+}
+
+.form-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 40px;        /* ← more padding */
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-container input,
+.form-container button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;        /* adds nicer spacing to inputs/buttons */
+}
+

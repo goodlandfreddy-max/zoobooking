@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Hotel Booking Confirmed 🏨</h1>
+
+<div class="form-box">
+   
+    <p><strong>Check‑in:</strong> {{ checkin }}</p>
+    <p><strong>Check‑out:</strong> {{ checkout }}</p>
+    <p><strong>Rooms:</strong> {{ rooms }}</p>
+    <p><strong>Nights:</strong> {{ nights }}</p>
+    <p><strong>Total Cost:</strong> £{{ cost }}</p>
+    
+
+    <a href="/home" class="purchase-btn">Back to Home</a>
+</div>
+
+{% endblock %}

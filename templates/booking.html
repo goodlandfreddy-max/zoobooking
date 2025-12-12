@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="page-title">Ticket Booking</h1>
+
+<form method="POST">
+    <div class="booking-container">
+
+        <!-- LEFT -->
+        <div class="left-column">
+            <h2 class="section-title">Select Date</h2>
+
+            <input type="text" id="date" name="date" required style="display:none;">
+            <div id="calendar" class="calendar-box"></div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right-column">
+            <h2 class="section-title">Ticket Options</h2>
+
+            <label>Adults</label>
+            <input type="number" name="adults" min="0" value="1">
+
+            <label>Children</label>
+            <input type="number" name="children" min="0" value="0">
+
+            <label>Students</label>
+            <input type="number" name="students" min="0" value="0">
+
+            <label>Carer</label>
+            <input type="number" name="carer" min="0" value="0">
+
+            <label>Concession</label>
+            <input type="number" name="concession" min="0" value="0">
+
+            <label>Under 3</label>
+            <input type="number" name="under3" min="0" value="0">
+
+            <label>Guidebook</label>
+            <input type="number" name="guidebook" min="0" value="0">
+
+            <button class="purchase-btn">Book Tickets</button>
+        </div>
+
+    </div>
+</form>
+
+<script>
+flatpickr("#calendar", {
+    inline: true,
+    minDate: "today",
+    dateFormat: "Y-m-d",
+    onChange: function(_, dateStr) {
+        document.getElementById("date").value = dateStr;
+    }
+});
+</script>
+
+{% endblock %}
